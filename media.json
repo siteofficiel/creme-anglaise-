@@ -59,23 +59,23 @@
   "events": [
     {
       "type": "upcoming",
-      "day": "13",
-      "month_fr": "decembre 2026",
-      "month_en": "December 2026",
-      "title_fr": "Marché de Noël",
-      "title_en": "Christmas market",
-      "place_fr": "Chateau de Beaumanoir, Évran 12h30",
-      "place_en": "Chateau de Beaumanoir, Évran 12h30"
-    },
-    {
-      "type": "upcoming",
       "day": "5",
       "month_fr": "decembre 2026",
       "month_en": "December 2026",
       "title_fr": "Concert de Noël, Trévérien Église ",
       "title_en": "Christmas Concert, Treverien Church",
-      "place_fr": "TREVERIEN",
-      "place_en": "TREVERIEN"
+      "place_fr": "TREVERIEN @ 18h30",
+      "place_en": "TREVERIEN @ 18h30"
+    },
+    {
+      "type": "upcoming",
+      "day": "13",
+      "month_fr": "decembre 2026",
+      "month_en": "December 2026",
+      "title_fr": "Marché de Noël",
+      "title_en": "Marché de Noël",
+      "place_fr": "Chateau de Beaumanoir, Évran 12h30",
+      "place_en": "Chateau de Beaumanoir, Évran 12h30"
     },
     {
       "type": "upcoming",
@@ -84,8 +84,8 @@
       "month_en": "December 2026",
       "title_fr": "Marché de Noël",
       "title_en": "Marché de Noël",
-      "place_fr": "Chateau de Beaumanoir, Evran",
-      "place_en": "Chateau de Beaumanoir, Evran"
+      "place_fr": "Chateau de Beaumanoir, Évran 12h30",
+      "place_en": "Chateau de Beaumanoir, Évran 12h30"
     },
     {
       "type": "past",
