@@ -1,6 +1,12 @@
 {
   "photos": [
     {
+      "file": "images/2026-12-01-mx4i0xe3-att.hyn-d6p1upf_kxijmphp8fhcjpt3hv2ckh715s9kyjm.jpeg",
+      "caption_fr": "Nouvelle photo",
+      "caption_en": "New photo",
+      "wide": false
+    },
+    {
       "file": "images/affiche-2026.jpg",
       "caption_fr": "affiche 2026",
       "caption_en": "affiche 2026",
