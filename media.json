@@ -2,20 +2,20 @@
   "photos": [
     {
       "file": "images/2026-12-01-mx4ijyiz-8b2869ba4ab52d99231706e33572824f.jpeg",
-      "caption_fr": "Nouvelle photo",
-      "caption_en": "New photo",
-      "wide": false
+      "caption_fr": "Fête de la musique Evran juin 2026",
+      "caption_en": "Fête de la musique Evran juin 2026",
+      "wide": true
     },
     {
       "file": "images/2026-12-01-mx4ijw05-4d9cb721f11d574a75313dee3989b8ed.jpeg",
-      "caption_fr": "Nouvelle photo",
-      "caption_en": "New photo",
+      "caption_fr": "Fête de la musique Evran juin 2026",
+      "caption_en": "Fête de la musique Evran juin 2026",
       "wide": false
     },
     {
       "file": "images/2026-12-01-mx4ijrhz-img_6846.jpeg",
-      "caption_fr": "Nouvelle photo",
-      "caption_en": "New photo",
+      "caption_fr": "Fête de la musique Evran juin 2026",
+      "caption_en": "Fête de la musique Evran juin 2026",
       "wide": false
     },
     {
@@ -76,12 +76,6 @@
       "file": "images/photo-3.jpg",
       "caption_fr": "Concert dans une église · Village breton",
       "caption_en": "Church concert · Breton village",
-      "wide": true
-    },
-    {
-      "file": "images/photo-4.jpg",
-      "caption_fr": "Concert en plein air · Bretagne",
-      "caption_en": "Outdoor concert · Brittany",
       "wide": true
     }
   ],
