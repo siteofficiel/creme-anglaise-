@@ -133,16 +133,6 @@
     },
     {
       "type": "upcoming",
-      "day": "19",
-      "month_fr": "décembre 2026",
-      "month_en": "December 2026",
-      "title_fr": "À venir !",
-      "title_en": "To be announced !",
-      "place_fr": "MIniac-Morvan",
-      "place_en": "Miniac-Morvan"
-    },
-    {
-      "type": "upcoming",
       "day": "13",
       "month_fr": "decembre 2026",
       "month_en": "December 2026",
@@ -150,6 +140,16 @@
       "title_en": "Marché de Noël",
       "place_fr": "Chateau de Beaumanoir, Évran 12h30",
       "place_en": "Chateau de Beaumanoir, Évran 12h30"
+    },
+    {
+      "type": "upcoming",
+      "day": "19",
+      "month_fr": "décembre 2026",
+      "month_en": "December 2026",
+      "title_fr": "À venir !",
+      "title_en": "To be announced !",
+      "place_fr": "MIniac-Morvan",
+      "place_en": "Miniac-Morvan"
     },
     {
       "type": "past",
